@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>planar_arm_lab</name><version>0.1.0</version>
+  <description>Planar 2R configuration-space planning course lab</description>
+  <maintainer email="zongyuanli-robotics@users.noreply.github.com">Course staff</maintainer>
+  <license>Educational use; see retained per-file notices</license>
+  <exec_depend>rclpy</exec_depend><exec_depend>ament_index_python</exec_depend>
+  <exec_depend>launch_ros</exec_depend><exec_depend>xacro</exec_depend>
+  <exec_depend>robot_state_publisher</exec_depend><exec_depend>joint_state_publisher_gui</exec_depend>
+  <exec_depend>joint_state_publisher</exec_depend><exec_depend>rviz2</exec_depend>
+  <exec_depend>ros_gz_sim</exec_depend><exec_depend>ros_gz_bridge</exec_depend>
+  <exec_depend>gz_ros2_control</exec_depend><exec_depend>controller_manager</exec_depend>
+  <exec_depend>joint_trajectory_controller</exec_depend><exec_depend>joint_state_broadcaster</exec_depend>
+  <exec_depend>action_msgs</exec_depend><exec_depend>control_msgs</exec_depend><exec_depend>trajectory_msgs</exec_depend><exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>python3-numpy</exec_depend><exec_depend>python3-matplotlib</exec_depend><exec_depend>python3-yaml</exec_depend>
+  <test_depend>python3-pytest</test_depend>
+  <export><build_type>ament_python</build_type></export>
+</package>

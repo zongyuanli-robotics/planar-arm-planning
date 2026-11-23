@@ -1,0 +1,12 @@
+# Frozen layouts; runtime never randomly regenerates these coordinates.
+name: course-three
+scenes:
+  case1:
+    obstacles: [[3.20, 1.10, 0.17], [1.00, 2.80, 0.16]]
+    goals: [[3.15, 2.85, 0.20]]
+  case2:
+    obstacles: [[1.00, 1.10, 0.18], [3.20, 2.80, 0.16]]
+    goals: [[1.0, 2.80, 0.20]]
+  case3:
+    obstacles: [[3.15, 1.10, 0.16], [1.00, 2.80, 0.16], [2.50, 3.50, 0.14]]
+    goals: [[3.35, 2.50, 0.20]]

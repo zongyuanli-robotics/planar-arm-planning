@@ -1,0 +1,5 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="planar_arm_starter">
+  <xacro:include filename="parameters.xacro"/>
+  <xacro:course_base x="${float('$(arg base_x)')}" y="${float('$(arg base_y)')}" height="${float('$(arg plane_height)')}"/>
+</robot>

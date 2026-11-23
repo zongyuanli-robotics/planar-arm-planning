@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <!-- Teacher-provided control integration, adapted from the course prototype. -->
+  <xacro:if value="$(arg sim)">
+    <ros2_control name="GazeboSimSystem" type="system">
+      <hardware><plugin>gz_ros2_control/GazeboSimSystem</plugin></hardware>
+      <joint name="joint1">
+        <command_interface name="position"><param name="min">$(arg joint1_lower)</param><param name="max">$(arg joint1_upper)</param></command_interface>
+        <state_interface name="position"><param name="initial_value">$(arg initial_theta1)</param></state_interface>
+        <state_interface name="velocity"/>
+      </joint>
+      <joint name="joint2">
+        <command_interface name="position"><param name="min">$(arg joint2_lower)</param><param name="max">$(arg joint2_upper)</param></command_interface>
+        <state_interface name="position"><param name="initial_value">$(arg initial_theta2)</param></state_interface>
+        <state_interface name="velocity"/>
+      </joint>
+    </ros2_control>
+    <gazebo><self_collide>false</self_collide>
+      <plugin filename="gz_ros2_control-system" name="gz_ros2_control::GazeboSimROS2ControlPlugin">
+        <parameters>$(arg controllers_file)</parameters><position_proportional_gain>1.0</position_proportional_gain>
+      </plugin>
+    </gazebo>
+  </xacro:if>
+</robot>

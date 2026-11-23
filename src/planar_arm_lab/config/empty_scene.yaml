@@ -1,0 +1,3 @@
+# Task 1 model loading: identical arm, no task obstacles or target.
+obstacles: []
+goals: []

@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <!-- Adapted from the existing course teacher prototype. -->
+  <xacro:macro name="box_inertial" params="mass length width height">
+    <inertial><origin xyz="${length/2} 0 0"/><mass value="${mass}"/>
+      <inertia ixx="${mass*(width*width+height*height)/12}" ixy="0" ixz="0"
+               iyy="${mass*(length*length+height*height)/12}" iyz="0"
+               izz="${mass*(length*length+width*width)/12}"/>
+    </inertial>
+  </xacro:macro>
+</robot>

@@ -1,0 +1,29 @@
+# Adapted from MOGI-ROS/Week-9-10-Simple-arm; Apache-2.0 (../LICENSE-BME).
+# Reduced to two course joints; 250 Hz and bounded tracking tolerances.
+controller_manager:
+  ros__parameters:
+    update_rate: 250
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+arm_controller:
+  ros__parameters:
+    type: joint_trajectory_controller/JointTrajectoryController
+    joints:
+    - joint1
+    - joint2
+    command_interfaces:
+    - position
+    state_interfaces:
+    - position
+    - velocity
+    allow_partial_joints_goal: false
+    action_monitor_rate: 25.0
+    constraints:
+      stopped_velocity_tolerance: 0.1
+      goal_time: 2.0
+      joint1:
+        trajectory: 0.12
+        goal: 0.025
+      joint2:
+        trajectory: 0.12
+        goal: 0.025

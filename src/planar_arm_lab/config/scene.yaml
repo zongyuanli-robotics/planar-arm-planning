@@ -1,0 +1,17 @@
+scene_set: course-three
+scene_id: case1
+window: [4.2, 4.2]
+arm_base: [2.1, 2.1]
+arm_links:
+  - [1.0, -90, 0.055, [-160, 160]]
+  - [0.8, 0, 0.055, [-150, 150]]
+granularity: 2
+edge_resolution: 0.25
+plane_height: 0.45
+link_width: 0.06
+link_height: 0.06
+fence_margin: 0.12
+trajectory:
+  max_velocity: [0.55, 0.55]
+  minimum_segment_time: 0.07
+  start_delay: 0.5

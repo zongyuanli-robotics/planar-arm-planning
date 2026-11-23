@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <xacro:arg name="base_x" default="2.1"/><xacro:arg name="base_y" default="2.1"/>
+  <xacro:arg name="plane_height" default="0.45"/>
+  <xacro:arg name="length1" default="1.0"/><xacro:arg name="length2" default="0.8"/>
+  <xacro:arg name="link_width" default="0.06"/><xacro:arg name="link_height" default="0.06"/>
+  <xacro:arg name="joint1_lower" default="-2.79252680319"/><xacro:arg name="joint1_upper" default="2.79252680319"/>
+  <xacro:arg name="joint2_lower" default="-2.61799387799"/><xacro:arg name="joint2_upper" default="2.61799387799"/>
+  <xacro:arg name="initial_theta1" default="-1.57079632679"/><xacro:arg name="initial_theta2" default="0"/>
+  <xacro:arg name="sim" default="false"/><xacro:arg name="controllers_file" default=""/>
+  <xacro:property name="L1" value="${float('$(arg length1)')}"/>
+  <xacro:property name="L2" value="${float('$(arg length2)')}"/>
+  <xacro:property name="W" value="${float('$(arg link_width)')}"/>
+  <xacro:property name="H" value="${float('$(arg link_height)')}"/>
+  <xacro:include filename="materials.xacro"/>
+  <xacro:include filename="base.xacro"/>
+  <xacro:include filename="inertial_macros.xacro"/>
+</robot>
